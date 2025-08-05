@@ -1,0 +1,113 @@
+<!DOCTYPE html> <!-- Mendeklarasikan bahwa dokumen ini adalah dokumen HTML5 -->
+<html lang="en"> <!-- Elemen root HTML dengan bahasa Inggris sebagai bahasa utama -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Menentukan encoding karakter sebagai UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Membuat halaman responsif di perangkat mobile -->
+    <title>MaSek</title> <!-- Judul tab browser -->
+
+    <link rel="stylesheet" href="/css/style.css"> <!-- File CSS utama untuk styling -->
+    <link rel="icon" href="/assets/logo.png"> <!-- Ikon favicon untuk tab browser -->
+
+    <!-- Memuat icon dari Google Fonts untuk digunakan (Material Symbols) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <!-- Memuat font khusus dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Beau+Rivage&family=Niconne&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <a href="/index.html" class="navbar-logo"> <!-- Logo dan link ke halaman utama -->
+            <img src="/assets/logo.png" alt="Logo MaSek"> <!-- Gambar logo MaSek -->
+            Ma<span>Sek</span> <!-- Teks logo dengan gaya khusus -->
+        </a>
+
+        <nav class="navbar"> <!-- Navigasi utama -->
+            <a href="/index.html">Home</a> <!-- Link ke halaman Home -->
+            <a href="/html/about.html">About</a> <!-- Link ke halaman About -->
+            <a href="/html/contact.html">Contact</a> <!-- Link ke halaman Contact -->
+            <a href="/html/country.html">Country</a> <!-- Link ke halaman Country -->
+
+            <div class="theme-switch-wrapper"> <!-- Pembungkus switch tema terang/gelap -->
+                <label class="theme-switch" for="checkbox"> <!-- Label untuk switch tema -->
+                    <input type="checkbox" id="checkbox" /> <!-- Checkbox untuk mengubah tema -->
+                    <div class="slider round"> <!-- Elemen slider bulat -->
+                        <span class="material-symbols-outlined sun-icon">light_mode</span> <!-- Ikon mode terang -->
+                        <span class="material-symbols-outlined moon-icon">dark_mode</span> <!-- Ikon mode gelap -->
+                    </div>
+                </label>
+            </div>
+        </nav>
+
+        <a href="#" id="menu"> <!-- Tombol menu untuk perangkat kecil (mobile) -->
+            <span class="material-symbols-outlined">menu</span> <!-- Ikon menu (hamburger) -->
+        </a>
+    </header>
+
+    <!-- MAIN: Konten utama detail resep akan dimuat di sini secara dinamis lewat JavaScript -->
+    <main id="recipe-detail"></main> <!-- Kontainer kosong untuk detail resep -->
+
+    <!-- FEEDBACK SECTION -->
+    <section class="feedback-section"> <!-- Bagian komentar dan rating dari pengguna -->
+        <h2 class="feedback-title">Komentar & Rating</h2> <!-- Judul bagian komentar -->
+
+        <!-- Formulir untuk komentar pengguna -->
+        <form id="feedback-form" class="feedback-form"> <!-- Form komentar dan rating -->
+            <div class="form-group">
+                <input type="text" id="user-name" name="user-name" placeholder="Nama Anda" required />
+                <!-- Input nama pengguna, wajib diisi -->
+            </div>
+
+            <div class="form-group">
+                <textarea id="user-comment" name="user-comment" rows="4" placeholder="Tulis komentar (maksimal 200 karakter)..." required maxlength="200"></textarea>
+                <!-- Input komentar pengguna, wajib diisi dan dibatasi 200 karakter -->
+                <div class="char-counter-wrapper">
+                    <span id="char-counter">0 / 200</span> <!-- Menampilkan jumlah karakter yang diketik -->
+                </div>
+            </div>
+
+            <div class="form-group rating-group"> <!-- Grup input untuk rating -->
+                <label for="user-rating">Rating</label> <!-- Label rating -->
+                <select id="user-rating" name="user-rating" required> <!-- Dropdown rating -->
+                    <option value="">Pilih:</option> <!-- Pilihan default -->
+                    <option value="5">5 </option> <!-- Rating 5 -->
+                    <option value="4">4 </option> <!-- Rating 4 -->
+                    <option value="3">3 </option> <!-- Rating 3 -->
+                    <option value="2">2 </option> <!-- Rating 2 -->
+                    <option value="1">1 </option> <!-- Rating 1 -->
+                </select>
+            </div>
+
+            <button type="submit" class="submit-button">Kirim</button> <!-- Tombol untuk mengirim komentar -->
+        </form>
+
+        <div id="thank-you-message" class="hidden">
+            Terima kasih atas komentarnya! <!-- Pesan terima kasih setelah form dikirim -->
+        </div>
+
+        <div id="comments-display-area"> <!-- Area untuk menampilkan komentar -->
+            <h3 class="comments-title">Komentar Terbaru</h3> <!-- Judul daftar komentar -->
+            <div id="comments-list-container"> <!-- Kontainer komentar pengguna -->
+                <p class="no-comments">Belum ada komentar. Jadilah yang pertama!</p> <!-- Pesan jika belum ada komentar -->
+            </div>
+        </div>
+
+        <!-- Pesan terima kasih setelah form berhasil dikirim (DUPLIKAT, sebaiknya hapus salah satu) -->
+        <div id="thank-you-message" class="hidden">
+            Terima kasih atas komentarnya!
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 MaSek by: Taufik Rahman.</p> <!-- Informasi hak cipta -->
+    </footer>
+
+    <!-- JavaScript utama untuk memuat resep dan logika interaktif -->
+    <script src="/javascript/script.js"></script> <!-- File JavaScript eksternal -->
+</body>
+
+</html>

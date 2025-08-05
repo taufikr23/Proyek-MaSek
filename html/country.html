@@ -1,0 +1,78 @@
+<!DOCTYPE html> <!-- Menandakan dokumen ini menggunakan standar HTML5 -->
+<html lang="id"> <!-- Tag pembuka HTML dengan bahasa Indonesia -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Menentukan encoding karakter UTF-8 untuk mendukung semua karakter -->
+    <title>MaSek</title> <!-- Judul halaman yang akan tampil di tab browser -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Membuat halaman responsif agar menyesuaikan ukuran layar perangkat -->
+
+    <link rel="stylesheet" href="/css/style.css"> 
+    <!-- Menghubungkan file CSS lokal untuk styling halaman -->
+
+    <link rel="icon" href="/assets/logo.png"> 
+    <!-- Ikon kecil yang muncul di tab browser (favicon) -->
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <!-- Mengimpor font ikon dari Google (Material Symbols) untuk penggunaan ikon seperti panah -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Beau+Rivage&family=Niconne&display=swap" rel="stylesheet">
+    <!-- Mengimpor tiga jenis font dekoratif dari Google Fonts untuk digunakan di teks halaman -->
+</head>
+
+<body> <!-- Bagian isi utama halaman -->
+
+    <!-- Bagian HEADER halaman -->
+<header>
+    <a href="/index.html" class="navbar-logo">
+        <img src="/assets/logo.png" alt="Logo MaSek">
+        Ma<span>Sek</span>
+    </a>
+
+    <nav class="navbar">
+        <a href="/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/contact.html">Contact</a>
+        <a href="/html/country.html">Country</a>
+
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round">
+                    <span class="material-symbols-outlined sun-icon">light_mode</span>
+                    <span class="material-symbols-outlined moon-icon">dark_mode</span>
+                </div>
+            </label>
+        </div>
+    </nav>
+
+    <a href="#" id="menu">
+        <span class="material-symbols-outlined">menu</span>
+    </a>
+</header>
+    
+    <h1>Resep Makanan Dunia</h1> 
+    <!-- Judul utama halaman -->
+
+    <input type="text" id="search-input" placeholder="Cari nama atau negara...">
+    <!-- Input teks untuk pencarian resep berdasarkan nama atau negara -->
+
+    <div id="country-buttons-container" class="button-container"></div>
+    <!-- Kontainer kosong yang nantinya akan diisi tombol berdasarkan negara, di-generate via JavaScript -->
+
+    <div id="recipe-list" class="card-container"></div>
+    <!-- Kontainer kosong yang nantinya akan berisi daftar resep dalam bentuk kartu, diisi dinamis -->
+
+    <!-- Bagian FOOTER halaman -->
+    <footer>
+        <p>&copy; 2025 MaSek by: Taufik Rahman.</p> 
+        <!-- Informasi hak cipta di bagian bawah halaman -->
+    </footer>
+
+    <script src="/javascript/country.js"></script> 
+    <script src="/javascript/script.js"></script>
+    <!-- Menyisipkan file JavaScript eksternal untuk logika dinamis halaman (filter, pencarian, render resep) -->
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html> <!-- Mendeklarasikan bahwa dokumen ini adalah dokumen HTML5 -->
+<html lang="en"> <!-- Elemen root HTML dengan bahasa Inggris sebagai default -->
+<head>
+    <meta charset="UTF-8"> <!-- Menentukan encoding karakter sebagai UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Membuat tampilan responsif di perangkat mobile -->
+    <title>MaSek</title> <!-- Judul tab browser -->
+
+    <link rel="icon" href="/assets/logo.png"> <!-- Ikon favicon untuk tab browser -->
+    <link rel="stylesheet" href="/css/style.css"> <!-- File CSS utama untuk styling -->
+
+    <!-- Icon font dari Google Material Symbols -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+    <!-- Mengoptimalkan pemuatan font dari Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Memuat tiga font tambahan dari Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Beau+Rivage&family=Niconne&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Bagian header yang berisi logo dan navigasi utama -->
+  <header>
+    <a href="/index.html" class="navbar-logo">
+        <img src="/assets/logo.png" alt=""> Ma<span>Sek</span> </a>
+
+    <nav class="navbar">
+        <a href="/html/about.html">About</a> <a href="/html/contact.html">Contact</a> <a href="/html/country.html">Country</a> <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round">
+                    <span class="material-symbols-outlined sun-icon">light_mode</span>
+                    <span class="material-symbols-outlined moon-icon">dark_mode</span>
+                </div>
+            </label>
+        </div>
+    </nav>
+
+    <a href="#" id="menu">
+        <span class="material-symbols-outlined">menu</span> </a>
+</header>
+    <main>
+        <!-- Bagian atas halaman: banner iklan atau promosi -->
+        <div class="advertisement-header">
+            <img src="/assets/logo3.png" alt="MaSek Cinnabon and Coffee Ad"> <!-- Gambar promosi -->
+        </div>
+
+        <!-- Kontainer pencarian -->
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Cari resep..."> <!-- Input pencarian -->
+            <button id="search-button">Cari</button> <!-- Tombol pencarian -->
+        </div>
+
+        <!-- Seksi yang menampilkan carousel resep terbaru -->
+        <div class="border">
+            <section class="recipe-carousel-container">
+                <div class="tentang">
+                    <h1>Resep Terpopuler</h1> <!-- Judul seksi carousel -->
+                </div>
+                <div class="recipe-carousel" id="recipe-carousel"></div> <!-- Tempat menampilkan resep dalam bentuk carousel -->
+
+                <!-- Tombol navigasi carousel -->
+                <button class="carousel-nav prev" id="prev-btn">&#10094;</button> <!-- Tombol kiri -->
+                <button class="carousel-nav next" id="next-btn">&#10095;</button> <!-- Tombol kanan -->
+            </section>
+
+            <!-- Seksi hasil pencarian yang muncul jika ada input -->
+            <section class="search-results-container hidden">
+                <h2>Hasil Pencarian</h2> <!-- Judul hasil pencarian -->
+                <div class="search-results" id="search-results"></div> <!-- Tempat menampilkan hasil -->
+            </section>
+        </div>
+
+        <!-- Seksi menampilkan resep-resep secara acak -->
+        <section class="random-recipes-container">
+            <h2 class="section-title">Resep</h2> <!-- Judul seksi -->
+            <div class="category-filters" id="category-filters"></div> <!-- Tempat tombol filter kategori -->
+            <div class="grid-container" id="random-recipe-grid"></div> <!-- Grid berisi resep acak -->
+            <div class="load-more-container">
+                <button id="load-more-btn" class="hidden">Selengkapnya</button> <!-- Tombol untuk load lebih banyak resep -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer halaman -->
+    <footer>
+        <p>&copy; 2025 MaSek by: Taufik Rahman.</p> <!-- Informasi hak cipta -->
+    </footer>
+
+    <!-- Script utama JavaScript untuk semua interaktivitas halaman -->
+    <script src="/javascript/script.js"></script> <!-- File script utama -->
+</body>
+</html>

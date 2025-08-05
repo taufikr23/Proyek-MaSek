@@ -1,0 +1,157 @@
+<!DOCTYPE html> 
+<!-- Mendefinisikan bahwa dokumen ini adalah HTML5 -->
+
+<html lang="en"> 
+<!-- Elemen root HTML, dengan atribut bahasa "en" (Inggris) -->
+
+<head>
+    <meta charset="UTF-8"> 
+    <!-- Menentukan set karakter UTF-8 agar mendukung berbagai simbol dan huruf -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- Membuat halaman responsive agar tampil baik di semua perangkat -->
+
+    <title>MaSek</title> 
+    <!-- Judul halaman yang muncul di tab browser -->
+
+    <link rel="stylesheet" href="/css/style.css"> 
+    <!-- Menyambungkan file CSS utama dari folder lokal untuk desain halaman -->
+
+    <link rel="icon" href="/assets/logo.png"> 
+    <!-- Favicon/logo kecil di tab browser -->
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" /> 
+    <!-- Menyisipkan font ikon dari Google (Material Symbols) untuk ikon seperti lokasi, email, dll -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Beau+Rivage&family=Niconne&display=swap"
+    rel="stylesheet">
+    <!-- Mengimpor 3 jenis font dekoratif dari Google Fonts untuk digunakan di halaman -->
+</head>
+
+<body>
+    <!-- Awal dari isi utama halaman -->
+
+  <header>
+    <a href="/index.html" class="navbar-logo">
+        <img src="/assets/logo.png" alt="Logo MaSek">
+        Ma<span>Sek</span>
+    </a>
+
+    <nav class="navbar">
+        <a href="/index.html">Home</a>
+        <a href="/html/about.html">About</a>
+        <a href="/html/contact.html">Contact</a>
+        <a href="/html/country.html">Country</a>
+
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round">
+                    <span class="material-symbols-outlined sun-icon">light_mode</span>
+                    <span class="material-symbols-outlined moon-icon">dark_mode</span>
+                </div>
+            </label>
+        </div>
+    </nav>
+
+    <a href="#" id="menu">
+        <span class="material-symbols-outlined">menu</span>
+    </a>
+</header>
+
+    <section id="contact" class="contact-section">
+        <!-- Bagian utama untuk informasi kontak dan formulir pesan -->
+
+        <div class="contact-header">
+            <!-- Header atau judul dari section kontak -->
+            <h2>Hubungi Kami</h2>
+            <p>
+                Ada pertanyaan atau masukan? Jangan ragu untuk menghubungi kami melalui form di bawah atau detail kontak di samping.
+            </p>
+        </div>
+
+        <div class="contact-container">
+            <!-- Kontainer utama yang membungkus info kontak dan form -->
+
+            <div class="contact-info">
+                <!-- Kolom informasi kontak -->
+                <h3>Informasi Kontak</h3>
+                <p>Kami senang mendengar dari Anda! Hubungi kami kapan saja.</p>
+
+                <div class="info-item">
+                    <!-- Baris informasi alamat -->
+                    <span class="material-symbols-outlined">location_on</span>
+                    <p>Jl. M.s Sianturi No. 17, Sibolga, Sumatera Utara, Indonesia</p>
+                </div>
+
+                <div class="info-item">
+                    <!-- Baris informasi email -->
+                    <span class="material-symbols-outlined">mail</span>
+                    <p><a>info@masek.com</a></p>
+                </div>
+
+                <div class="info-item">
+                    <!-- Baris informasi telepon -->
+                    <span class="material-symbols-outlined">call</span>
+                    <p><a>+62 82287 6655 84</a></p>
+                </div>
+
+                <div class="contact-social-media">
+                    <!-- Bagian media sosial -->
+                    <h4>Ikuti Kami</h4>
+                    <a href="https://www.facebook.com/Kunyik0?locale=id_ID" target="_blank" class="social-icon" aria-label="Facebook">
+                        <img src="/assets/fb.png" alt="Facebook">
+                    </a>
+                    <a href="https://www.instagram.com/taufikrtjg/" target="_blank" class="social-icon" aria-label="Instagram">
+                        <img src="/assets/ig.png" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <!-- Kolom formulir pengiriman pesan -->
+                <h3>Kirim Pesan Anda</h3>
+
+                <form>
+                    <!-- Formulir kontak -->
+
+                    <div class="form-group">
+                        <!-- Input nama lengkap -->
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" required>
+                    </div>
+
+                    <div class="form-group">
+                        <!-- Input email -->
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <!-- Input textarea untuk pesan -->
+                        <label for="pesan">Pesan Anda</label>
+                        <textarea id="pesan" name="pesan" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-kirim">Kirim Pesan</button>
+                    <!-- Tombol kirim formulir -->
+                </form>
+
+                <div id="contact-thank-you" class="hidden" >
+                    <!-- Pesan terima kasih setelah formulir dikirim -->
+                    <h3>Terima kasih!</h3>
+                    <p>Pesan Anda telah kami terima. Kami akan segera menghubungi Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <!-- Bagian footer halaman -->
+        <p>&copy; 2025 MaSek by: Taufik Rahman.</p>
+    </footer>
+
+    <script src="/javascript/script.js"></script>
+    <!-- File JavaScript eksternal yang mungkin menangani validasi dan logika kirim form -->
+</body>
+</html>
